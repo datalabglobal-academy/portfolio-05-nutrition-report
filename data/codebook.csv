@@ -1,0 +1,35 @@
+file,column,meaning,values
+children,child_id,Child number: household and line,
+children,hh_id,Household number. Links to households.csv,
+children,lga,Local Government Area,
+children,area,Urban or rural,Urban; Rural
+children,stratum,Stratum: the urban or rural part of an LGA,
+children,cluster,Cluster (enumeration area) selected in the stratum,1 to 160
+children,hh_weight,Sampling weight,
+children,team,Field team,T01 to T10
+children,measurer,Person who measured the child,M01 to M20
+children,interview_date,Date of interview,
+children,sex,Sex,1 = Male; 2 = Female
+children,dob_year,Year of birth. Empty if unknown,
+children,dob_month,Month of birth. Empty if unknown,
+children,dob_day,Day of birth. Empty if unknown,
+children,age_months_reported,Age in months written down by the interviewer. Use it for checks only,
+children,height_cm,Length or height in cm. Empty if the child was not present,
+children,position,How the child was measured,l = lying down; h = standing
+children,weight_kg,Weight in kg. Not needed for stunting,
+households,hh_id,Household number,
+households,lga,Local Government Area,
+households,area,Urban or rural,Urban; Rural
+households,hh_size,Number of members,
+households,hh_weight,Sampling weight,
+households,wealth_group,Five equal groups of the population by household wealth,1 = poorest; 5 = richest
+measurer_test,measurer,Person tested,M01 to M20
+measurer_test,test_child,Child measured in the test,S01 to S10
+measurer_test,round,First or second measurement,1; 2
+measurer_test,height_cm,Height recorded by the measurer,
+measurer_test,supervisor_cm,Height recorded by the supervisor. Treat it as correct,
+who_height_for_age,sex,Sex,1 = Male; 2 = Female
+who_height_for_age,age_days,Age in days,
+who_height_for_age,l,First WHO number (L),
+who_height_for_age,m,Second WHO number (M): the expected height in cm,
+who_height_for_age,s,Third WHO number (S),
