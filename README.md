@@ -6,6 +6,18 @@ Take a nutrition survey from raw measurements to a four-page policy brief. This 
 
 > **The data are synthetic.** They imitate Gambian patterns, but no real child or household is in them. They are not official statistics and must not be quoted as such.
 
+## Try it first: 45 minutes, Excel only
+
+New to data work? Start here. Check 20 children against the WHO height limits, and decide which of two villages needs help first. You need no coding.
+
+1. Click **`try_it_first.xlsx`** in the list of files above.
+2. Click the **download** button (the arrow pointing down) at the top right of the page that opens.
+3. Open the file in Excel on a computer. If a yellow bar appears at the top, click **Enable Editing**.
+
+The answers are on the last sheet. If you enjoy it, the full project is below. It needs Python or R.
+
+**Want to learn this with a teacher?** Write to [datalabglobal2023@gmail.com](mailto:datalabglobal2023@gmail.com) and ask about our courses.
+
 ## The situation
 
 A new nutrition programme can start in only a few places. The minister asks: *which young children are most at risk of stunting, and where should support go first?*
